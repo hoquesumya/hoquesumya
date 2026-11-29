@@ -13,8 +13,7 @@
 <div>
   <h2> 💃 <i> A liitle bit About me <i></h2>
   <ul>
-     👩‍🎓 I am a senior, studying Computer Science at Columbia University.<br>
-     🌟 I am PI-Theta and NSF scholarship recipient<br>
+     👩‍🎓 I am a SWE at Spotify. Currenly focusing on distrubted hyperscale computing.<br>
      🤖 Love to learn about designing and building large-scale applications <br>
   </ul>
   <h3> 💻 Tech Stack</h3>
